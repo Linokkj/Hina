@@ -1,4 +1,4 @@
-Hina — Plataforma de Catálogo de Animes
+# Hina — Plataforma de Catálogo de Animes
 
 ![Status](https://img.shields.io/badge/status-concluído-success)
 ![PHP](https://img.shields.io/badge/PHP-Backend-777BB4?logo=php&logoColor=white)
@@ -6,13 +6,13 @@ Hina — Plataforma de Catálogo de Animes
 ![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?logo=javascript&logoColor=black)
 ![License](https://img.shields.io/badge/license-não%20definida-lightgrey)
 
-O Hina é uma plataforma web desenvolvida para consulta, organização e gerenciamento de informações sobre animes. O sistema oferece catálogo, pesquisa, visualização de detalhes, episódios, favoritos e comentários, além de um painel administrativo para gerenciamento dos conteúdos.
+O **Hina** é uma plataforma web desenvolvida para consulta, organização e gerenciamento de informações sobre animes. O sistema oferece catálogo, pesquisa, visualização de detalhes, episódios, favoritos e comentários, além de um painel administrativo para gerenciamento dos conteúdos.
 
 Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) do curso Técnico em Desenvolvimento de Sistemas da Proz Educação.
 
 ---
 
-1. Informações do projeto
+## 1. Informações do projeto
 
 | Informação | Descrição |
 |---|---|
@@ -25,15 +25,15 @@ Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) do curso Técnic
 | Professor | Luciano Rocha |
 | Desenvolvedores | Paulo Henrique Pereira Dias e Luiz Felipe dos Santos |
 
-2. Funcionalidades
+## 2. Funcionalidades
 
-Usuários
+### Usuários
 - Cadastro de usuários.
 - Autenticação e encerramento de sessão.
 - Gerenciamento de perfil.
 - Alteração de nome e imagem de perfil.
 
-Catálogo
+### Catálogo
 - Exibição de animes cadastrados.
 - Pesquisa de animes.
 - Visualização de sinopses e informações.
@@ -41,12 +41,12 @@ Catálogo
 - Consulta de episódios e temporadas.
 - Acesso a trailers cadastrados.
 
-Interação
+### Interação
 - Adicionar e remover animes dos favoritos.
 - Publicar comentários.
 - Registrar avaliações, conforme as funcionalidades implementadas.
 
-Administração
+### Administração
 - Painel administrativo protegido por controle de acesso.
 - Cadastro de animes.
 - Edição de informações.
@@ -54,7 +54,7 @@ Administração
 - Gerenciamento de episódios.
 - Integração com a API AniList para consulta de informações.
 
-3. Tecnologias utilizadas
+## 3. Tecnologias utilizadas
 
 | Tecnologia | Aplicação |
 |---|---|
@@ -69,9 +69,9 @@ Administração
 | AniList GraphQL | Consulta de informações sobre animes |
 | Font Awesome | Ícones da interface |
 
-Observação: as versões exatas de PHP e XAMPP devem ser conferidas no ambiente utilizado. O arquivo SQL analisado identifica MariaDB 10.4.32.
+**Observação:** as versões exatas de PHP e XAMPP devem ser conferidas no ambiente utilizado. O arquivo SQL analisado identifica MariaDB 10.4.32.
 
-4. Arquitetura do sistema
+## 4. Arquitetura do sistema
 
 O Hina utiliza uma arquitetura cliente-servidor.
 
@@ -109,7 +109,7 @@ O fluxo de funcionamento ocorre da seguinte maneira:
 
 O sistema também possui integração externa com a API AniList, utilizada na área administrativa.
 
-5. Banco de dados
+## 5. Banco de dados
 
 O banco de dados relacional organiza as informações principais do sistema.
 
@@ -125,19 +125,19 @@ O banco utiliza identificadores para organizar os registros e relacionamentos en
 
 O script SQL disponibilizado no repositório deve ser utilizado para a criação e importação da estrutura do banco.
 
-6. Segurança
+## 6. Segurança
 
 O projeto utiliza mecanismos básicos de segurança para proteger as operações e os dados dos usuários.
 
-- Sessões PHP: manutenção da autenticação.
-- Controle de acesso: verificação de permissões administrativas.
-- PDO: comunicação com o banco de dados.
-- Consultas preparadas: proteção contra injeção SQL nas operações em que são utilizadas.
-- `password_hash()`: geração de hash para armazenamento de senhas.
-- `password_verify()`: verificação das senhas durante o login.
-- Validação de dados: tratamento das informações recebidas pelos formulários.
+- **Sessões PHP:** manutenção da autenticação.
+- **Controle de acesso:** verificação de permissões administrativas.
+- **PDO:** comunicação com o banco de dados.
+- **Consultas preparadas:** proteção contra injeção SQL nas operações em que são utilizadas.
+- **`password_hash()`:** geração de hash para armazenamento de senhas.
+- **`password_verify()`:** verificação das senhas durante o login.
+- **Validação de dados:** tratamento das informações recebidas pelos formulários.
 
-Cuidados antes da publicação
+### Cuidados antes da publicação
 
 - Não publicar senhas reais.
 - Não disponibilizar tokens de APIs.
@@ -148,9 +148,9 @@ Cuidados antes da publicação
 
 O uso dessas medidas reduz riscos, mas não representa uma garantia de ausência de vulnerabilidades.
 
-7. Instalação e execução
+## 7. Instalação e execução
 
-Requisitos
+### Requisitos
 
 - Windows, Linux ou outro sistema compatível com o XAMPP.
 - XAMPP instalado.
@@ -160,7 +160,7 @@ Requisitos
 - Navegador atualizado.
 - Extensão cURL habilitada para os recursos de integração externa.
 
-1. Clonar o repositório
+### 1. Clonar o repositório
 
 Abra o terminal e execute:
 
@@ -174,7 +174,7 @@ Entre na pasta:
 cd Hina
 ```
 
-2. Configurar o servidor
+### 2. Configurar o servidor
 
 Copie os arquivos do projeto para a pasta `htdocs` do XAMPP.
 
@@ -184,14 +184,14 @@ Exemplo:
 C:\xampp\htdocs\Hina
 ```
 
-3. Iniciar o XAMPP
+### 3. Iniciar o XAMPP
 
 Abra o painel de controle do XAMPP e inicie:
 
 - Apache
 - MySQL
 
-4. Importar o banco de dados
+### 4. Importar o banco de dados
 
 1. Acesse `http://localhost/phpmyadmin`.
 2. Crie o banco de dados utilizado pelo projeto, chamado `hina`.
@@ -212,9 +212,9 @@ $username = "root";
 $password = "";
 ```
 
-Atenção: o exemplo acima representa uma configuração local de referência. Ajuste os dados conforme sua instalação. Não utilize credenciais administrativas sem senha em ambientes públicos ou de produção.
+**Atenção:** o exemplo acima representa uma configuração local de referência. Ajuste os dados conforme sua instalação. Não utilize credenciais administrativas sem senha em ambientes públicos ou de produção.
 
- 6. Executar o sistema
+### 6. Executar o sistema
 
 Abra o navegador e acesse:
 
@@ -241,9 +241,9 @@ Foram registrados testes funcionais para verificar os principais recursos da apl
 
 A equipe também informou que realizou testes de instalação em outro computador, com funcionamento satisfatório.
 
-9. Integrações externas
+## 9. Integrações externas
 
-AniList API
+### AniList API
 
 O projeto utiliza a API AniList GraphQL para consultar informações sobre animes no fluxo administrativo.
 
@@ -253,7 +253,7 @@ https://anilist.gitbook.io/anilist-apiv2-docs/
 
 A consulta depende de conexão com a internet e da disponibilidade do serviço externo.
 
-10. Estrutura do projeto
+## 10. Estrutura do projeto
 
 A organização dos arquivos pode ser consultada diretamente no repositório.
 
@@ -261,22 +261,22 @@ Principais arquivos PHP identificados durante o desenvolvimento:
 
 ```text
 Hina/
-  ├── index.php
-  ├── login.php
-  ├── cadastro.php
-  ├── painel.php
-  ├── perfil.php
-  ├── anime.php
-  ├── adicionar_anime.php
-  ├── editar.php
-  ├── excluir.php
-  ├── conexao.php
-  └── arquivos e diretórios complementares
+├── index.php
+├── login.php
+├── cadastro.php
+├── painel.php
+├── perfil.php
+├── anime.php
+├── adicionar_anime.php
+├── editar.php
+├── excluir.php
+├── conexao.php
+└── arquivos e diretórios complementares
 ```
 
 Os arquivos complementares incluem recursos de interface, imagens, estilos, scripts e o banco de dados SQL.
 
- 11. Melhorias futuras
+## 11. Melhorias futuras
 
 - Aprimorar a responsividade.
 - Ampliar os recursos de pesquisa.
@@ -286,11 +286,11 @@ Os arquivos complementares incluem recursos de interface, imagens, estilos, scri
 - Implementar novos recursos de interação.
 - Avaliar a criação de uma versão mobile.
 
- 12. Equipe de desenvolvimento
+## 12. Equipe de desenvolvimento
 
-Paulo Henrique Pereira Dias
+**Paulo Henrique Pereira Dias**
 
-Luiz Felipe dos Santos
+**Luiz Felipe dos Santos**
 
 Professor orientador: Luciano Rocha.
 
@@ -298,7 +298,7 @@ Instituição: Proz Educação — Técnico em Desenvolvimento de Sistemas.
 
 Turma: 251BTTDS — 2026.
 
-13. Referências
+## 13. Referências
 
 - PHP: https://www.php.net/manual/pt_BR/
 - MariaDB: https://mariadb.com/kb/en/documentation/
@@ -309,6 +309,6 @@ Turma: 251BTTDS — 2026.
 
 ---
 
-Hina — Plataforma de Catálogo de Animes
+**Hina — Plataforma de Catálogo de Animes**
 
 Desenvolvido como projeto acadêmico de conclusão de curso — Proz Educação, 2026.
